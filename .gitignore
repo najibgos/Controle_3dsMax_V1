@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/config.toml
+*.pyc
+.streamlit/cache/
+.cache/
+
+# PDF générés
+*.pdf
+controle_3dsmax_*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs et bases de données
+*.log
+*.sql
+*.sqlite
+*.db
+
+# Fichiers de configuration personnels
+config.py
+secrets.py
+.env
+.venv
+
+# Fichiers temporaires
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# OS
+Thumbs.db
+desktop.ini
+.directory
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Déploiement
+*.egg-info/
+dist/
+build/
